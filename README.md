@@ -62,10 +62,8 @@ sambil terus menggali dunia **Cloud** dan **AI / Machine Learning**.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=asyraf28&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=asyraf28&layout=compact&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=Asyraf28&hide_border=true" alt="GitHub streak" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=asyraf28&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img height="180" src="https://streak-stats.demolab.com/?user=Asyraf28&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
 
